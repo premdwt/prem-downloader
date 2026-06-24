@@ -1,0 +1,7 @@
+/target/
+**/*.rs.bk
+Cargo.lock
+downloads/
+prem_error.log
+.idea/
+.vscode/

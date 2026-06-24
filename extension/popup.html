@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: #66fcf1;
+      font-family: 'Courier New', Courier, monospace;
+      width: 250px;
+      margin: 0;
+      padding: 20px;
+      border: 1px solid #45a29e;
+      text-align: center;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      text-shadow: 0 0 10px #66fcf1;
+      border-bottom: 1px solid #1f2833;
+      padding-bottom: 10px;
+    }
+    button {
+      background: #1f2833;
+      color: #c5c6c7;
+      border: 2px solid #45a29e;
+      padding: 12px 15px;
+      font-family: inherit;
+      font-weight: bold;
+      font-size: 0.9rem;
+      cursor: pointer;
+      width: 100%;
+      text-transform: uppercase;
+      transition: all 0.2s ease-in-out;
+      box-shadow: 0 0 5px rgba(69, 162, 158, 0.3);
+      margin-bottom: 15px;
+    }
+    button:hover {
+      background: #45a29e;
+      color: #0b0c10;
+      box-shadow: 0 0 15px #66fcf1;
+    }
+    button:active {
+      transform: scale(0.98);
+    }
+    .status {
+      font-size: 0.8rem;
+      color: #c5c6c7;
+      min-height: 1.2em;
+    }
+    .glitch {
+      animation: glitch 1s linear infinite;
+    }
+    @keyframes glitch {
+      2%, 64% { transform: translate(2px,0) skew(0deg); }
+      4%, 60% { transform: translate(-2px,0) skew(0deg); }
+      62% { transform: translate(0,0) skew(5deg); }
+    }
+  </style>
+</head>
+<body>
+  <h2 class="glitch">PREM LINK</h2>
+  <button id="sendBtn">Send Page to PREM</button>
+  <div id="status" class="status">STANDING BY...</div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
